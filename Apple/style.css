@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cursor {
+    cursor: pointer;
+}
+a:hover {
+    text-decoration: underline;
+}
+.button1 {
+    height: 55px;
+    width: 185px;
+    border: 1px solid rgb(245, 245, 247);
+    border-radius: 50px;
+    background-color: #000000;
+    color: #f5f5f7;
+    padding: 17px 30px;
+    font-weight: 400;
+    font-family: Arial;
+}
+.button1:hover {
+    border: 1px solid #000000;
+    background-color: rgb(245, 245, 247);
+    color: #000000;
+}
+.button2 {
+    height: 55px;
+    width: 185px;
+    border: 1px solid #000000;
+    border-radius: 50px;
+    background-color: #f5f5f7;
+    color: #000000;
+    padding: 17px 30px;
+    font-weight: 400;
+    font-family: Arial;
+}
+.button2:hover {
+    border: 1px solid #f5f5f7;
+    background-color: #000000;
+    color: rgb(245, 245, 247);
+}
+.callout {
+    color: #86868B;
+    font-size: 17px;
+    font-family: Arial;
+    margin-top: 10px;
+}
+
+
+/* Navigation Bar */
+
+
+.nav-bar {
+    background: #161617;
+    height: 44px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.nav-content {
+    font-family: Arial;
+    height: 44px;
+    width: 1024px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+
+/* Section Hero */
+
+
+.section-hero {
+    height: 1100px;
+    width: 100%;
+    padding-top: 80px;
+    background: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.img-container1 {
+    height: 650px;
+    width: 650px;
+    background-size: cover;
+    margin-left: 130px;
+}
+.copy-container1 {
+    height: 280px;
+    width: 868px;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section-copy1 {
+    height: 180px;
+    width: 868px;
+    color: #86868B;
+    font-size: 28px;
+    font-family: Arial;
+    font-weight: 600;
+    text-align: center;
+}
+.cta-container1 {
+    margin-top: 50px;
+}
+
+
+/* Section iPhone 17 Pro */
+
+
+.section-iphone17pro {
+    height: 1190px;
+    width: 100%;
+    padding-top: 80px;
+    background: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.copy-container2 {
+    height: 300px;
+    width: 500px;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-bottom: 300px;
+    margin-left: 300px;
+}
+.section-copy2 {
+    height: 180px;
+    width: 868px;
+    color: #86868B;
+    font-size: 28px;
+    font-family: Arial;
+    font-weight: 600;
+    margin-top: 280px;
+    text-align: center;
+}
+.cta-container2 {
+    margin-top: 80px;
+}
+.img-container2 {
+    height: 510px;
+    width: 1130px;
+}
+
+
+/* Section iPhone Air */
+
+
+.section-iphoneair {
+    height: 400px;
+    width: 100%;
+    padding-top: 80px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.section-content3 {
+    height: 1323px;
+    margin-top: 1000px;
+}
+.copy-container3 {
+    height: 200px;
+    width: 300px;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-bottom: 300px;
+    margin-left: 300px;
+}
+.section-copy3 {
+    height: 180px;
+    width: 868px;
+    color: #86868B;
+    font-size: 28px;
+    font-family: Arial;
+    font-weight: normal;
+    margin-top: 280px;
+    text-align: center;
+}
+.cta-container3 {
+    height: 110px;
+    width: 370px;
+    margin-top: 80px;
+    margin-left: 60px;
+}
+.img-container3 {
+    height: 811px;
+    width: 960px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-top: 400px;
+}
+
+
+/* Footer */
+
+
+.footer {
+    height: 600px;
+    width: 100%;
+    background-color: rgb(245, 245, 247);
+    margin-top: 1090px;
+}
+
+
+/* Foot Panel 1 */
+
+
+.foot-panel1 {
+    height: 300px;
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    border-top:1px solid #86868B;
+    margin-left: 150px;
+}
+ul {
+    margin-top: 20px;
+    font-family: Arial;
+    color: #0000008F;
+}
+ul p {
+    font-weight: bold;
+
+}
+ul a {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+.bottomline {
+    font-family: Arial;
+    font-size: smaller;
+    margin-left: 150px;
+}
+hr {
+    width: 80%;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+
+/* Foot Panel 2 */
+
+
+.foot-panel2 {
+    font-family: Arial;
+    font-size: smaller;
+    margin-left: 10px;
+    margin-right: 16px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer-legal {
+    width: 600px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.bottomlinetxt {
+    color: #0066CC;
+}
